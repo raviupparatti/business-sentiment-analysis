@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQs | Sentiment Analyzer</title>
+  <style>
+    body {
+      background-color: #0b0f19;
+      color: #e2e8f0;
+      font-family: "Inter", sans-serif;
+      margin: 0;
+      padding: 2rem;
+    }
+    h1 {
+      color: #06b6d4;
+    }
+    details {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      padding: 10px 15px;
+    }
+    summary {
+      cursor: pointer;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+    p {
+      margin-left: 10px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <h1>❓ Frequently Asked Questions</h1>
+
+  <details open>
+    <summary>How does the Sentiment Analyzer work?</summary>
+    <p>
+      It identifies positive and negative words in each feedback entry, calculates a score,
+      and classifies it as Positive, Negative, or Neutral.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I upload my own CSV file?</summary>
+    <p>
+      Yes, you can upload any CSV file with one feedback comment per line.
+      The system automatically processes it.
+    </p>
+  </details>
+
+  <details>
+    <summary>What kind of visualizations are available?</summary>
+    <p>
+      The dashboard shows a Pie Chart, Bar Chart, and a Word Frequency list
+      highlighting common terms in your dataset.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I export the results?</summary>
+    <p>
+      Yes, once analysis is complete, you can download a detailed CSV report
+      containing all processed feedback and sentiment results.
+    </p>
+  </details>
+
+  <details>
+    <summary>Does it support real-time analysis?</summary>
+    <p>
+      Currently, the app performs offline processing on uploaded text or files.
+      Integration with live APIs is planned for future versions.
+    </p>
+  </details>
+
+  <p>← <a href="/">Back to App</a></p>
+</body>
+</html>
